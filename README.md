@@ -5,7 +5,6 @@ After finishing my first few projects I'm excited to show you my new found skill
 This interactive dashboard allows you to filter data science roles by title, country and employment type to analyse median salaries, job platforms, and total job availebility.  
 
 ![Portfolio GIF](./Portfolio_01_GIF03.gif) 
-
 [Checkout my work here](Project_1-Dashboard)
 
 ## Salary analysis  
