@@ -14,5 +14,6 @@ This Excel project analyzes the data job market by exploring how different roles
 <img width="401" height="241" alt="Screenshot 2026-12-15 154616" src="https://github.com/user-attachments/assets/8fa02ba1-f0fa-4157-93b3-57c680787b40" />  
 <img width="350" height="213" alt="Screenshot 2026-12-15 154603" src="https://github.com/user-attachments/assets/a6ad7648-e011-43db-9694-494f8b99ddff" />  
 
+
 [Checkout my work here](Project_2-Analysis)
 
