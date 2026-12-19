@@ -12,7 +12,7 @@ To understand the data science job market, I asked the following:
 3. **What are the top skills of data professionals?**
 4. **What’s the pay for the top 10 skills?**
 
-### Excel Skills Used
+### Excel skills used
 
 The following Excel skills were utilized for analysis:
 
@@ -22,7 +22,7 @@ The following Excel skills were utilized for analysis:
 - **Power Query**
 - **Power Pivot**
 
-#### Data Jobs Dataset
+#### Data jobs dataset
 
 The dataset used for this project contains real-world data science job information from 2023.
 
@@ -33,12 +33,14 @@ It includes detailed information on:
 - Locations
 - Skills
 
+[Checkout my full work here](Project_2-Analysis)
+
 ## 1.Do more skills get you better pay?
 ### Skill: Power Query (ETL)
 
 I first used Power Query to extract the original data (data_salary_all.xlsx) and create two queries:  
-- First one with all the data jobs information.  
-- The second listing the skills for each job ID.
+- First one with all the data jobs information, Salary_jobs_all.
+- The second listing the skills for each job ID, Salary_jobs_skills.
 After I cleaned the query and loaded it into tables. Below here you see the finalized query's before loading, ready to be analyzed.
 
 Salary_jobs_all  
@@ -77,23 +79,23 @@ To calculate the median year salary I used DAX.
 
 ### 📊 Analysis
 
-In this PivotTable below you'll see that most jobs are pretty aligned with their median salaries with some exceptions, like engineer jobs of Cloud, Machine learning and software. In these cases you're better of working in the USA. The median salary column can be filtered by country.   
+In this PivotTable below you'll see that most countries are pretty aligned with their median salaries with some exceptions, like Cloud  engineer. Machine learning engineer and software engineer. In these cases you're better of working in the USA. The median salary column can be filtered by country.   
+
 <img width="1147" height="400" alt="image" src="https://github.com/user-attachments/assets/38c08f09-185f-4dba-ba68-0786bcbc4451" />
 
 ## 3.What are the top skills of data professionals?
 
 ### Skill: Power Pivot
 
-#### Power Pivot
-
 I created a data model by integrating the `data_jobs_all` and `data_jobs_skills` tables into one model. Since I had already cleaned the data using Power Query; Power Pivot created a relationship between these two tables.
 
 Created a relationship between my two tables using the `job_id` column.  
+
 <img width="421" height="395" alt="Screenshot 2026-12-18 101054" src="https://github.com/user-attachments/assets/dfb1d2b5-c5da-4572-8a7a-10639c522c36" />
 
 ### Analysis
 
-I've analyzed which one of these skills are most commonly used in data jobs. Which particular skills depends on what Science role you are looking for. The applied filter Shows SQL are  Python mostly used in general. Below i'll demonstrate this showing 3 different filters included in the science roles. Check my full project is you want to filter more roles in sciences.
+I've analyzed which one of these skills are most commonly used in data jobs. Which particular skills depends on what science role you are looking for. The applied filter Shows SQL and Python are mostly used in general. Below I'll demonstrate this showing 3 different filters included in the science roles. Check my full project is you want to filter more roles in sciences.
 
 Data analyst  
 <img width="490" height="216" alt="Screenshot 2026-12-18 140529" src="https://github.com/user-attachments/assets/d7593a1a-0765-40f2-b85a-379623b0fe86" />  
@@ -106,13 +108,12 @@ Data scientist
 
 ### Skill: Advanced Charts (Pivot Chart)
 
-#### PivotChart
-
 I created a combo PivotChart to plot median salary and skill likelihood (%) from my PivotTable.
   
 ### Analysis  
 
 Higher median salaries are associated with skills like Python, Oracle, and SQL, suggesting their critical role in high-paying tech jobs. Skills like PowerPoint and Word have the lowest median salaries and likelihood, indicating less specialization and demand in high-salary sectors.  
+
 <img width="398" height="238" alt="Screenshot 2026-12-18 101207" src="https://github.com/user-attachments/assets/3698650e-d02a-455a-8192-931e99204d32" />  
 
 ## Conclusion
