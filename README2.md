@@ -41,7 +41,7 @@ It includes detailed information on:
 I first used Power Query to extract the original data (data_salary_all.xlsx) and create two queries:  
 - First one with all the data jobs information, Salary_jobs_all.
 - The second listing the skills for each job ID, Salary_jobs_skills.
-After I cleaned the query and loaded it into tables. Below here you see the finalized query's before loading, ready to be analyzed.
+After I cleaned the query and loaded it into tables. Below you see the finalized query's before loading, ready to be analyzed.
 
 Salary_jobs_all  
 <img width="1916" height="649" alt="2_Project_Analysis_Screenshot3" src="https://github.com/user-attachments/assets/ddd34674-6631-41a0-84a4-249b5a788d5f" />  
@@ -79,7 +79,7 @@ To calculate the median year salary I used DAX.
 
 ### 📊 Analysis
 
-In this PivotTable below you'll see that most countries are pretty aligned with their median salaries with some exceptions, like Cloud  engineer. Machine learning engineer and software engineer. In these cases you're better of working in the USA. The median salary column can be filtered by country.   
+In this PivotTable below you'll see that most countries are pretty aligned with their median salaries with some exceptions, like Cloud  engineer, Machine learning engineer and software engineer. In these cases you're better of working in the USA. The median salary column can be filtered by country.   
 
 <img width="1147" height="400" alt="image" src="https://github.com/user-attachments/assets/38c08f09-185f-4dba-ba68-0786bcbc4451" />
 
@@ -95,7 +95,7 @@ Created a relationship between my two tables using the `job_id` column.
 
 ### Analysis
 
-I've analyzed which one of these skills are most commonly used in data jobs. Which particular skills depends on what science role you are looking for. The applied filter Shows SQL and Python are mostly used in general. Below I'll demonstrate this showing 3 different filters included in the science roles. Check my full project is you want to filter more roles in sciences.
+I've analyzed which one of these skills are most commonly used in data jobs. Which particular skills depends on what science role you are looking for. The applied filter Shows SQL and Python are mostly used in general. Below I'll demonstrate this showing 3 different filters included in the science roles. Check my full project if you want to filter more roles in sciences.
 
 Data analyst  
 <img width="490" height="216" alt="Screenshot 2026-12-18 140529" src="https://github.com/user-attachments/assets/d7593a1a-0765-40f2-b85a-379623b0fe86" />  
