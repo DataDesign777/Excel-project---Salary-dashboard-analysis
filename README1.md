@@ -22,7 +22,7 @@ The dataset used for this project contains real-world data science job informati
 - **Locations**
 - **Skills**
 
-[Checkout my full work here](1_Salary_Dashboard.xlsx)
+[Checkout my full work here](Project_1-Dashboard)
 
 # Dashboard build
 
